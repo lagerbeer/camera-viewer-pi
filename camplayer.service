@@ -1,0 +1,15 @@
+[Unit]
+Description=RPi IP Camera Player
+After=network-online.target graphical.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 /home/pi/camplayer.py
+Restart=always
+User=pi
+Environment="DISPLAY=:0"
+Environment="XAUTHORITY=/home/pi/.Xauthority"
+ExecStartPre=/bin/sleep 10
+
+[Install]
+WantedBy=graphical.target

@@ -1,0 +1,17 @@
+# Real camera credentials and network layout - never commit these
+cameras.json
+
+# Login password hash and session secret
+auth_config.json
+.flask_secret_key
+
+# Backups made during deploys
+*.bak-*
+
+# Logs
+*.log
+camplayer_log.txt
+camera_system.log
+
+__pycache__/
+*.pyc

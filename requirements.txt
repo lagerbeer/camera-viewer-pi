@@ -1,0 +1,8 @@
+Flask==2.2.2
+Werkzeug==2.2.2
+numpy==1.24.2
+
+# OpenCV is installed as a system package (python3-opencv) on Raspberry Pi
+# OS rather than via pip - see README for install instructions. If you'd
+# rather use pip, `opencv-python` works too, but the apt build is what this
+# project is tested against on Raspberry Pi OS (Bookworm).
