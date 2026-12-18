@@ -67,3 +67,7 @@ This is designed for a trusted home LAN, not the open internet:
 - The web dashboard is served over plain HTTP — don't expose port 5000 to the internet without putting it behind a reverse proxy with TLS.
 - The login is a single shared password gate, not a multi-user account system — appropriate for a household device, not a multi-tenant one.
 - RTSP URLs (including camera credentials) are visible in the Camera Configuration panel to anyone signed in.
+
+## License
+
+[MIT](LICENSE) © 2026 lagerbeer
