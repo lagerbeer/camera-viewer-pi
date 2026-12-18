@@ -2,6 +2,8 @@
 
 A self-hosted viewer and web control panel for RTSP IP cameras, built to run on a Raspberry Pi with a monitor attached. It shows a live local display (fullscreen grid, dual-camera, single-camera, or auto-rotating views) and serves a password-protected web dashboard for the same feeds plus camera management, on the same local network.
 
+![Camera System web page: camera status, viewer (feed hidden here for privacy) and play, stop, grid and rotate controls](docs/dashboard.png)
+
 Originally built around Reolink-style cameras (`rtsp://user:pass@ip:554/h264Preview_01_sub`), but works with any RTSP source.
 
 ## Features
